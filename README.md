@@ -18,14 +18,12 @@ Developed with Claude Code 2.1.357.
 
 ## Install
 
-Download or clone this repository, then run:
-
 ```sh
-claude plugin marketplace add /path/to/usage-plugin
+claude plugin marketplace add CongDT197/usage-rings
 claude plugin install usage-rings@usage-plugin
 ```
 
-Start a new session, or run `/reload-plugins` in an open one. Keep the folder where it is: Claude Code reads the plugin from there.
+Start a new session, or run `/reload-plugins` in an open one.
 
 To remove it:
 
