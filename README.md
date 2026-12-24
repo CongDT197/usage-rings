@@ -2,6 +2,8 @@
 
 A Claude Code plugin that shows your 5-hour and weekly usage limits above the prompt box.
 
+![The usage frame in VS Code: the 5h ring at 34%, resets in 46m, and the Week ring at 5%, resets in 6d 19h](docs/preview.png)
+
 - **Two rings**, `5h` on the left and `Week` on the right, with the percentage used in the middle.
 - **Time to reset** next to each ring, updated every minute.
 - **Warnings**: `Running low` from 80% and `Limit reached` from 100%.
