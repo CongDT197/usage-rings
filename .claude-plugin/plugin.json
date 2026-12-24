@@ -1,0 +1,1 @@
+{ "name": "usage-rings", "version": "0.1.0", "license": "MIT", "description": "Shows 5-hour and weekly usage limits above the prompt; press to run /usage.", "types": "./types/index.d.ts" }
